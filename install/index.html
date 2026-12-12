@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>安装与部署 — OPCERP</title>
+    <meta
+      name="description"
+      content="OPCERP 安装方式：Docker 安装包与桌面安装包，支持 Windows / macOS / Linux。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="page">
+    <header class="page-bar">
+      <div class="wrap page-bar-inner">
+        <a class="page-brand" href="../index.html">OPCERP</a>
+        <nav class="page-nav" aria-label="页面导航">
+          <a href="../index.html">首页</a>
+          <a href="./index.html" aria-current="page">安装</a>
+          <a href="../packages/install/README.md">安装包说明</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Install</p>
+          <h1 class="page-title">安装方式与安装包</h1>
+          <p>
+            提供两种交付形态。客户电脑需先安装并启动
+            <strong>Docker Desktop</strong>（Windows / macOS）或 Docker Engine（Linux）。
+          </p>
+        </div>
+
+        <div class="install-grid">
+          <article class="install-card">
+            <p class="eyebrow">方式一</p>
+            <h2>Docker 安装包</h2>
+            <p>
+              适合服务器与已装 Docker 的环境。一键安装 PostgreSQL、后端与前端，运维命令清晰。
+            </p>
+            <ul class="install-points">
+              <li>脚本：install.sh / install.ps1</li>
+              <li>启停、卸载脚本齐全</li>
+              <li>自动生成 SECRET_KEY 与数据库密码</li>
+            </ul>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="./docker.html">查看 Docker 安装说明</a>
+              <a class="btn btn-dark" href="../packages/install/docker/">浏览安装包文件</a>
+            </div>
+          </article>
+
+          <article class="install-card">
+            <p class="eyebrow">方式二</p>
+            <h2>桌面安装包</h2>
+            <p>
+              适合车间 / 办公室客户机。安装到本机目录，生成桌面快捷方式，双击启动并打开浏览器。
+            </p>
+            <ul class="install-points">
+              <li>Windows / macOS / Linux</li>
+              <li>底层仍用 Docker 跑服务（稳定）</li>
+              <li>可选 OPCERP.exe 启动器</li>
+            </ul>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="./desktop.html">查看桌面安装说明</a>
+              <a class="btn btn-dark" href="../packages/install/desktop/">浏览安装包文件</a>
+            </div>
+          </article>
+        </div>
+
+        <section class="download-panel">
+          <h2>下载安装包（Zip）</h2>
+          <p>
+            将厂商用 <code>opcerp/install/package.sh</code> 打好的 zip 放到
+            <code>website/packages/downloads/</code> 后，下方链接即可使用。
+          </p>
+          <div class="download-list" id="download-list">
+            <a class="btn btn-primary" href="../packages/downloads/">打开下载目录</a>
+            <a
+              class="btn btn-dark"
+              href="https://github.com/webcatevan/opcerp"
+              target="_blank"
+              rel="noreferrer"
+              >从 GitHub 获取源码</a
+            >
+          </div>
+          <p class="download-note">
+            完整产品源码与编排在安装包 zip 内；本站
+            <code>packages/install/</code> 同步了安装脚本与说明，便于预览。
+          </p>
+        </section>
+
+        <section class="req-panel">
+          <h2>环境要求</h2>
+          <div class="cap-list">
+            <div class="cap-item">
+              <strong>Docker</strong>
+              <span>Desktop 20.10+ 或 Engine；Compose v2（docker compose）</span>
+            </div>
+            <div class="cap-item">
+              <strong>首次联网</strong>
+              <span>需拉取 postgres:16 等基础镜像并构建应用镜像</span>
+            </div>
+            <div class="cap-item">
+              <strong>浏览器</strong>
+              <span>安装完成后访问 http://localhost ，首次创建管理员账号</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <div><strong>OPCERP</strong> · 安装与部署</div>
+        <div><a href="../index.html">返回首页</a></div>
+      </div>
+    </footer>
+  </body>
+</html>

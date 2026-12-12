@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>桌面安装 — OPCERP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="page">
+    <header class="page-bar">
+      <div class="wrap page-bar-inner">
+        <a class="page-brand" href="../index.html">OPCERP</a>
+        <nav class="page-nav" aria-label="页面导航">
+          <a href="./index.html">安装总览</a>
+          <a href="./docker.html">Docker</a>
+          <a href="./desktop.html" aria-current="page">桌面</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="wrap prose-page">
+        <p class="eyebrow">Desktop</p>
+        <h1 class="page-title">桌面安装包</h1>
+        <p>
+          适合车间与办公室客户机：安装到本机、生成快捷方式、双击启动并打开浏览器。底层仍通过 Docker 运行服务。
+        </p>
+
+        <h2>Windows</h2>
+        <pre class="code-block"><code>cd install\desktop\windows
+.\Install-OPCERP.ps1</code></pre>
+        <p>完成后双击桌面「启动 OPCERP」。卸载：<code>.\Uninstall-OPCERP.ps1</code></p>
+
+        <h2>macOS</h2>
+        <pre class="code-block"><code>cd install/desktop/macos
+chmod +x *.sh
+./install.sh</code></pre>
+        <p>双击桌面「启动 OPCERP.command」。</p>
+
+        <h2>Linux</h2>
+        <pre class="code-block"><code>cd install/desktop/linux
+chmod +x *.sh
+./install.sh</code></pre>
+        <p>终端执行 <code>opcerp</code>，或从应用菜单启动。</p>
+
+        <h2>说明</h2>
+        <ul class="install-points">
+          <li>请先安装并启动 Docker Desktop / Engine</li>
+          <li>首次启动会构建镜像，耗时较长</li>
+          <li>默认访问地址：http://localhost</li>
+        </ul>
+
+        <div class="cta-actions" style="margin-top: 2rem">
+          <a class="btn btn-primary" href="../packages/install/desktop/">浏览桌面安装包文件</a>
+          <a class="btn btn-dark" href="./index.html">返回安装总览</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <div><strong>OPCERP</strong> · 桌面安装</div>
+        <div><a href="../index.html">返回首页</a></div>
+      </div>
+    </footer>
+  </body>
+</html>

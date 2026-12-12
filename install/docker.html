@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Docker 安装 — OPCERP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="page">
+    <header class="page-bar">
+      <div class="wrap page-bar-inner">
+        <a class="page-brand" href="../index.html">OPCERP</a>
+        <nav class="page-nav" aria-label="页面导航">
+          <a href="./index.html">安装总览</a>
+          <a href="./docker.html" aria-current="page">Docker</a>
+          <a href="./desktop.html">桌面</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="wrap prose-page">
+        <p class="eyebrow">Docker</p>
+        <h1 class="page-title">Docker 安装包</h1>
+        <p>适合服务器与已安装 Docker 的电脑。一键拉起数据库、API 与 Web 界面。</p>
+
+        <h2>安装步骤</h2>
+        <ol class="steps">
+          <li>安装并启动 <a href="https://www.docker.com/products/docker-desktop/" target="_blank" rel="noreferrer">Docker Desktop</a>（或 Docker Engine）。</li>
+          <li>获取完整 OPCERP 安装包（含源码），进入 <code>install/docker</code> 目录。</li>
+          <li>执行安装脚本：</li>
+        </ol>
+
+        <pre class="code-block"><code># macOS / Linux
+chmod +x *.sh
+./install.sh
+
+# Windows PowerShell
+.\install.ps1</code></pre>
+
+        <p>浏览器打开 <strong>http://localhost</strong>，首次访问创建管理员账号。</p>
+
+        <h2>日常命令</h2>
+        <div class="cap-list">
+          <div class="cap-item"><strong>启动</strong><span>./start.sh　或　.\start.ps1</span></div>
+          <div class="cap-item"><strong>停止</strong><span>./stop.sh　或　.\stop.ps1</span></div>
+          <div class="cap-item"><strong>卸载</strong><span>./uninstall.sh　或　.\uninstall.ps1</span></div>
+          <div class="cap-item"><strong>清空数据</strong><span>./uninstall.sh --purge　或　.\uninstall.ps1 -Purge</span></div>
+        </div>
+
+        <h2>配置</h2>
+        <p>
+          配置文件为 <code>install/docker/.env</code>（安装时自动生成）。局域网访问请修改
+          <code>ALLOWED_ORIGINS</code> 与 <code>FRONTEND_URL</code>。
+        </p>
+
+        <div class="cta-actions" style="margin-top: 2rem">
+          <a class="btn btn-primary" href="../packages/install/docker/">浏览 Docker 安装包文件</a>
+          <a class="btn btn-dark" href="./index.html">返回安装总览</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <div><strong>OPCERP</strong> · Docker 安装</div>
+        <div><a href="../index.html">返回首页</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
